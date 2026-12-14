@@ -1,4 +1,4 @@
-# tipscore v1
+# tipbot v1
 
 Reads Telegram channels, scores each **equity BUY** tip 1-10, and sends the breakdown to your own Saved Messages.
 Options, futures and sell calls are skipped in v1. The score summarises risk factors. It does not predict returns.
