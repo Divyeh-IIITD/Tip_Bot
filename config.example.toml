@@ -1,0 +1,16 @@
+# Copy to config.toml and fill in. Never share or commit config.toml.
+
+[telegram]
+api_id = 0                      # from https://my.telegram.org  (API development tools)
+api_hash = ""
+channels = ["@channel_username"]  # channels you have already joined
+read_saved_messages = true        # also read messages forwarded or pasted into Saved Messages
+
+[llm]
+url = "http://localhost:11434/api/chat"   # Ollama default
+model = "llama3.1:8b"                     # ~5 GB at 4-bit; fits an 8 GB RTX 4060
+num_ctx = 4096
+
+[review]
+min_age_days = 5      # tips younger than this are not judged yet
+expire_days = 30      # open tips older than this are marked 'expired'

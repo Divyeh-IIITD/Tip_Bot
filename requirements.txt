@@ -1,0 +1,8 @@
+telethon>=1.36
+yfinance>=0.2.50
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+# GPU sentiment (optional - the bot still works without these, sentiment is just neutral):
+transformers>=4.44
+# torch is installed separately, see README (needs the CUDA build for your RTX 4060)
